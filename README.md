@@ -36,7 +36,7 @@ cerveau/
 ## L'installer
 **Le plus simple** : ouvre Claude Code et colle ce message :
 ```
-Installe ce skill : clone https://github.com/rayanbenaz-cloud/second-cerveau dans ~/.claude/skills/second-cerveau
+Installe ce skill : clone https://github.com/rayansystemes/second-cerveau dans ~/.claude/skills/second-cerveau
 ```
 
 **Ou à la main** : bouton vert « Code » → « Download ZIP », dézippe, renomme le dossier `second-cerveau` (sans
